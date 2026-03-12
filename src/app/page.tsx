@@ -10,7 +10,7 @@ export default function Home() {
           <h1 className="max-w-md text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
             Apps developed by o3o.
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
+          <div className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
             <ul className="list-disc list-inside">
               <li className="text-black dark:text-zinc-50 hover:text-blue-700">
                 <a
@@ -22,7 +22,7 @@ export default function Home() {
                 </a>
               </li>
             </ul>
-          </p>
+          </div>
         </div>
 
         <div className="hidden flex flex-col gap-4 text-base font-medium sm:flex-row">
